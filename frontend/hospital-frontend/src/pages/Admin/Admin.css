@@ -1,0 +1,63 @@
+﻿/* Admin Page */
+.admin {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.admin h2 {
+  margin-bottom: 25px;
+  color: #1e293b;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Table */
+.admin table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Table Header */
+.admin thead {
+  background: #2563eb;
+  color: white;
+}
+
+.admin th {
+  padding: 16px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Table Body */
+.admin td {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #334155;
+  font-size: 14px;
+}
+
+.admin tbody tr:hover {
+  background: #f8fafc;
+  transition: 0.2s;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin {
+    padding: 15px;
+  }
+
+  .admin table {
+    display: block;
+    overflow-x: auto;
+  }
+}

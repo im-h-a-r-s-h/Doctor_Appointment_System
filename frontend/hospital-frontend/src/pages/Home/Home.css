@@ -1,0 +1,10 @@
+.doctor-list {
+  list-style: none;
+  padding: 0;
+}
+.doctor-list li {
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin: 5px;
+  cursor: pointer;
+}

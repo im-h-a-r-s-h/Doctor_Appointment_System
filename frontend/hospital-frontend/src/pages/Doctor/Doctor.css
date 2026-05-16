@@ -1,0 +1,113 @@
+﻿/* Doctor Page */
+.doctor {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.doctor h2 {
+  margin-bottom: 25px;
+  color: #1e293b;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Table Container */
+.doctor table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Table Head */
+.doctor thead {
+  background: #2563eb;
+  color: white;
+}
+
+.doctor th {
+  padding: 16px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Table Body */
+.doctor td {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #334155;
+  font-size: 14px;
+}
+
+.doctor tbody tr:hover {
+  background: #f8fafc;
+  transition: 0.2s;
+}
+
+/* Buttons */
+.doctor button {
+  margin-right: 8px;
+  margin-bottom: 6px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+/* Different Button Colors */
+.doctor button:nth-child(1) {
+  background: #22c55e;
+  color: white;
+}
+
+.doctor button:nth-child(2) {
+  background: #3b82f6;
+  color: white;
+}
+
+.doctor button:nth-child(3) {
+  background: #ef4444;
+  color: white;
+}
+
+.doctor button:nth-child(4) {
+  background: #f59e0b;
+  color: white;
+}
+
+.doctor button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Error */
+.error {
+  color: red;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .doctor {
+    padding: 15px;
+  }
+
+  .doctor table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .doctor button {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}

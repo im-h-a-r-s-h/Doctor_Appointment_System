@@ -1,0 +1,30 @@
+﻿.login {
+  text-align: center;
+  padding: 30px;
+}
+
+.role-select button {
+  margin: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.role-select .active {
+  background-color: #007bff;
+  color: white;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+}

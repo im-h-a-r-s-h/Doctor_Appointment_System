@@ -1,0 +1,10 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+.form input, .form select {
+  margin: 5px;
+  padding: 8px;
+}
