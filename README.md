@@ -1,4 +1,4 @@
-Hospital Management System - Ethara.AI Assessment
+Hospital Management System
 ===============================
 
 Hospital Management System is a full-stack application for managing hospital operations including user authentication, doctor and patient management, appointments scheduling, and prescriptions.
